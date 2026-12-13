@@ -7,7 +7,7 @@ export const siteConfig = {
   companyName: "Aldermandates",
   domain: "aldermandates.com",
   contactEmail: "rushabh@aldermandates.com",
-  bookingUrl: "https://calendly.com/pandyarushabh19/30min", // Booking link for 30-min intro calls
+  bookingUrl: "https://calendly.com/pandyarushabh19/30min", // Update to /15min if you change your Calendly event URL
   copyrightYear: "2027",
 } as const;
 

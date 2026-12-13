@@ -53,7 +53,7 @@ export function Hero({ onSeeProcess }: HeroProps) {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 rounded-md bg-[#09090B] px-6 py-3.5 text-sm font-medium text-white transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#18181B] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#09090B] focus-visible:ring-offset-2"
           >
-            Book a 30-Min Intro Call
+            Book a 15-Min Intro Call
             <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
           </a>
 

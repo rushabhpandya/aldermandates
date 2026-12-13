@@ -49,7 +49,7 @@ export function ProcessSection() {
               <div className="mt-8 pt-4 border-t border-[#E4E4E7]/80 flex items-center gap-2">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
                 <span className="font-mono text-[11px] text-[#52525B] uppercase tracking-[0.06em]">
-                  Managed end-to-end
+                  {item.footerTag}
                 </span>
               </div>
             </div>

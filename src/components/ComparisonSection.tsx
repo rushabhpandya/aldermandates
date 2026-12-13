@@ -12,7 +12,7 @@ export function ComparisonSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-medium tracking-[0.12em] text-[#52525B] uppercase">
-            00 / THE PROBLEM VS. THE SYSTEM
+            THE PROBLEM VS. THE SYSTEM
           </p>
           <h2 className="mt-3 text-3xl font-semibold tracking-[-0.025em] text-[#09090B] sm:text-4xl">
             Stop letting referrals dictate your engineering utilization.

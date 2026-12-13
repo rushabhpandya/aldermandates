@@ -1,12 +1,9 @@
-import { ArrowUpRight, Check, Copy } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { siteConfig } from "../config";
 
-interface FinalCtaSectionProps {
-  copied: boolean;
-  onCopyEmail: () => void;
-}
+export function FinalCtaSection() {
+  const mailtoHref = `mailto:${siteConfig.contactEmail}?subject=Outbound%20Pipeline%20Inquiry`;
 
-export function FinalCtaSection({ copied, onCopyEmail }: FinalCtaSectionProps) {
   return (
     <section id="book" className="bg-[#FAFAFA] py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -24,7 +21,7 @@ export function FinalCtaSection({ copied, onCopyEmail }: FinalCtaSectionProps) {
             </h2>
 
             <p className="mt-4 text-base leading-relaxed text-[#A1A1AA]">
-              Book a 30-minute intro call to map your target US/UK buyer
+              Book a 15-minute intro call to map your target US/UK buyer
               profile, deal size, and monthly outbound capacity.
             </p>
 
@@ -35,27 +32,17 @@ export function FinalCtaSection({ copied, onCopyEmail }: FinalCtaSectionProps) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FAFAFA] px-6 py-3.5 text-sm font-medium text-[#09090B] transition-all duration-150 hover:-translate-y-0.5 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#09090B]"
               >
-                Schedule 30-Min Call
+                Schedule 15-Min Call
                 <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
               </a>
 
-              <button
-                type="button"
-                onClick={onCopyEmail}
-                className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border border-[#27272A] bg-[#18181B] px-5 py-3.5 font-mono text-xs font-medium text-[#FAFAFA] transition-colors hover:border-[#3F3F46] hover:bg-[#27272A] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#09090B]"
+              <a
+                href={mailtoHref}
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-[#27272A] bg-[#18181B] px-5 py-3.5 font-mono text-xs font-medium text-[#FAFAFA] transition-colors hover:border-[#3F3F46] hover:bg-[#27272A] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#09090B]"
               >
-                {copied ? (
-                  <>
-                    <Check className="h-3.5 w-3.5 text-[#10B981]" strokeWidth={2.5} />
-                    <span className="text-[#10B981]">Copied!</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-3.5 w-3.5 text-[#A1A1AA]" strokeWidth={1.75} />
-                    <span>Copy {siteConfig.contactEmail}</span>
-                  </>
-                )}
-              </button>
+                <Mail className="h-3.5 w-3.5 text-[#A1A1AA]" strokeWidth={1.75} />
+                <span>Email {siteConfig.contactEmail}</span>
+              </a>
             </div>
           </div>
         </div>

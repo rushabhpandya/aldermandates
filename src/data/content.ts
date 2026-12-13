@@ -18,6 +18,7 @@ export interface ProcessStep {
   title: string;
   description: string;
   meta: string;
+  footerTag: string;
 }
 
 export interface DeliverableItem {
@@ -119,6 +120,7 @@ export const processSteps: ProcessStep[] = [
     description:
       "Dedicated secondary domains, strict SPF/DKIM/DMARC authentication, multi-inbox rotation, and gradual automated warmup before sending a single cold email.",
     meta: "DAYS 1–21 · DELIVERABILITY FOUNDATION",
+    footerTag: "DNS & WARMUP VERIFIED",
   },
   {
     step: "02",
@@ -126,6 +128,7 @@ export const processSteps: ProcessStep[] = [
     description:
       "Hand-curated prospect lists of US & UK technology leaders filtered by company size, growth stage, and technical alignment with your shop's core capabilities.",
     meta: "VERIFIED ACCOUNTS · STACK & SIGNAL MATCHED",
+    footerTag: "ICP & SIGNAL AUDITED",
   },
   {
     step: "03",
@@ -133,6 +136,7 @@ export const processSteps: ProcessStep[] = [
     description:
       "Concise, plain-text outreach written like a technical peer—no spam templates. We manage follow-ups and book qualified discovery calls directly onto your calendar.",
     meta: "ONGOING · REPLY TRIAGE & BOOKING",
+    footerTag: "QUALIFIED CALLS BOOKED",
   },
 ];
 
@@ -147,7 +151,7 @@ export const deliverables: DeliverableItem[] = [
     code: "SPEC 02",
     title: "SPF, DKIM, DMARC & Reputation Monitoring",
     description:
-      "Strict cryptographic authentication, custom tracking domains, automated warmup cadence, and ongoing inbox placement monitoring.",
+      "Strict SPF, DKIM, and DMARC authentication, zero-pixel plain-text sending, automated warmup cadence, and ongoing inbox placement monitoring.",
   },
   {
     code: "SPEC 03",
