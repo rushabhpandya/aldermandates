@@ -50,7 +50,7 @@ export function FinalCtaSection() {
                       strokeWidth={2.5}
                     />
                     <span className="text-[#10B981]">
-                      Opening mail · Address copied
+                      Copied {siteConfig.contactEmail}
                     </span>
                   </>
                 ) : (
