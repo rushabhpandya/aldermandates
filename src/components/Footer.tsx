@@ -1,5 +1,6 @@
-import { Mail } from "lucide-react";
+import { Check, Mail } from "lucide-react";
 import { siteConfig } from "../config";
+import { useEmailCopy } from "../hooks/useEmailCopy";
 import type { LegalDocType } from "./LegalModal";
 
 interface FooterProps {
@@ -8,6 +9,7 @@ interface FooterProps {
 
 export function Footer({ onOpenLegal }: FooterProps) {
   const mailtoHref = `mailto:${siteConfig.contactEmail}?subject=Outbound%20Pipeline%20Inquiry`;
+  const { copied, triggerCopy } = useEmailCopy(siteConfig.contactEmail, 2500);
 
   return (
     <footer className="border-t border-[#E4E4E7] bg-white py-10">
@@ -28,10 +30,22 @@ export function Footer({ onOpenLegal }: FooterProps) {
         <div className="flex flex-wrap items-center gap-5 text-xs text-[#52525B]">
           <a
             href={mailtoHref}
+            onClick={triggerCopy}
             className="inline-flex items-center gap-1.5 font-mono text-xs text-[#52525B] transition-colors hover:text-[#09090B] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#09090B] rounded-sm px-1 py-0.5"
           >
-            <Mail className="h-3 w-3" strokeWidth={1.75} />
-            <span>{siteConfig.contactEmail}</span>
+            {copied ? (
+              <>
+                <Check className="h-3 w-3 text-[#10B981]" strokeWidth={2.5} />
+                <span className="text-[#10B981]">
+                  {siteConfig.contactEmail} (Copied)
+                </span>
+              </>
+            ) : (
+              <>
+                <Mail className="h-3 w-3" strokeWidth={1.75} />
+                <span>{siteConfig.contactEmail}</span>
+              </>
+            )}
           </a>
 
           <button
