@@ -1,9 +1,11 @@
 import { ArrowUpRight, Mail } from "lucide-react";
 import { siteConfig } from "../config";
 
-export function Hero() {
-  const sampleLeadsHref = `mailto:${siteConfig.contactEmail}?subject=Sample%20leads%20for%20our%20practice`;
+interface HeroProps {
+  onOpenSampleLeads: () => void;
+}
 
+export function Hero({ onOpenSampleLeads }: HeroProps) {
   return (
     <section
       id="top"
@@ -51,13 +53,14 @@ export function Hero() {
             <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
           </a>
 
-          <a
-            href={sampleLeadsHref}
-            className="inline-flex items-center justify-center gap-2 rounded-md border border-[#E4E4E7] bg-white px-6 py-3.5 text-sm font-medium text-[#09090B] transition-all duration-150 hover:border-[#D4D4D8] hover:bg-[#F4F4F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#09090B] focus-visible:ring-offset-2"
+          <button
+            type="button"
+            onClick={onOpenSampleLeads}
+            className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border border-[#E4E4E7] bg-white px-6 py-3.5 text-sm font-medium text-[#09090B] transition-all duration-150 hover:border-[#D4D4D8] hover:bg-[#F4F4F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#09090B] focus-visible:ring-offset-2"
           >
             <Mail className="h-4 w-4 text-[#52525B]" strokeWidth={1.75} />
             Request 2 Free Sample Leads
-          </a>
+          </button>
         </div>
       </div>
     </section>
