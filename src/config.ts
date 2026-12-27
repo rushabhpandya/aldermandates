@@ -12,8 +12,6 @@ export const siteConfig = {
 } as const;
 
 export const navLinks = [
-  { label: "Why Outbound", targetId: "why-outbound" },
   { label: "Process", targetId: "process" },
-  { label: "Deliverables", targetId: "deliverables" },
   { label: "FAQ", targetId: "faq" },
 ] as const;

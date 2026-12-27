@@ -1,9 +1,7 @@
 import { useCallback, useState } from "react";
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
-import { ComparisonSection } from "./components/ComparisonSection";
 import { ProcessSection } from "./components/ProcessSection";
-import { DeliverablesSection } from "./components/DeliverablesSection";
 import { FaqSection } from "./components/FaqSection";
 import { FinalCtaSection } from "./components/FinalCtaSection";
 import { Footer } from "./components/Footer";
@@ -23,10 +21,8 @@ export function App() {
     <div className="min-h-screen bg-[#FAFAFA] text-[#09090B]">
       <Navbar onNavigate={scrollToSection} />
       <main>
-        <Hero onSeeProcess={() => scrollToSection("process")} />
-        <ComparisonSection />
+        <Hero />
         <ProcessSection />
-        <DeliverablesSection />
         <FaqSection />
         <FinalCtaSection />
       </main>

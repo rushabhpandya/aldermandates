@@ -8,23 +8,22 @@ interface FooterProps {
 }
 
 export function Footer({ onOpenLegal }: FooterProps) {
-  const mailtoHref = `mailto:${siteConfig.contactEmail}?subject=Outbound%20Pipeline%20Inquiry`;
+  const mailtoHref = `mailto:${siteConfig.contactEmail}?subject=Sample%20leads%20for%20our%20practice`;
   const { copied, triggerCopy } = useEmailCopy(siteConfig.contactEmail, 2500);
 
   return (
-    <footer className="border-t border-[#E4E4E7] bg-white py-10">
-      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
-        <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-4">
-          <span className="font-semibold tracking-[0.14em] text-xs text-[#09090B] uppercase">
+    <footer className="border-t border-[#E4E4E7] bg-white py-8">
+      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-5 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-[#52525B]">
+          <span className="font-semibold tracking-[0.14em] text-[#09090B] uppercase">
             {siteConfig.companyName.toUpperCase()}
           </span>
-          <span className="hidden text-[#D4D4D8] sm:inline" aria-hidden="true">
+          <span className="text-[#D4D4D8]" aria-hidden="true">
             /
           </span>
-          <p className="text-xs text-[#52525B]">
-            &copy; {siteConfig.copyrightYear} {siteConfig.companyName}. All
-            rights reserved.
-          </p>
+          <span>
+            &copy; {siteConfig.copyrightYear} {siteConfig.companyName}
+          </span>
         </div>
 
         <div className="flex flex-wrap items-center gap-5 text-xs text-[#52525B]">
